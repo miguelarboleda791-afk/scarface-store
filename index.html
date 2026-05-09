@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SCARFACE STORE</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        SCARFACE STORE
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#inicio">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#catalogo">Catálogo</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#reservas">Reservas</a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+      <h1>SCARFACE STORE</h1>
+
+      <p>
+        Moda exclusiva de diseñador
+      </p>
+
+      <a href="#catalogo" class="btn btn-danger btn-lg mt-3">
+        Ver Catálogo
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- CATÁLOGO -->
+  <section class="container py-5" id="catalogo">
+
+    <h2 class="titulo">
+      Colección Premium
+    </h2>
+
+    <div class="row g-4">
+
+      <!-- PRODUCTO 1 -->
+      <div class="col-md-4">
+
+        <div class="card producto-card h-100">
+
+          <img
+            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop"
+            class="card-img-top"
+            alt="camiseta"
+          >
+
+          <div class="card-body text-center">
+
+            <h5 class="card-title">
+              Camiseta Luxury Black
+            </h5>
+
+            <p class="card-text">
+              Diseño urbano premium.
+            </p>
+
+            <h4 class="precio">
+              $120.000
+            </h4>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCTO 2 -->
+      <div class="col-md-4">
+
+        <div class="card producto-card h-100">
+
+          <img
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200&auto=format&fit=crop"
+            class="card-img-top"
+            alt="chaqueta"
+          >
+
+          <div class="card-body text-center">
+
+            <h5 class="card-title">
+              Chaqueta Red Edition
+            </h5>
+
+            <p class="card-text">
+              Colección limitada elegante.
+            </p>
+
+            <h4 class="precio">
+              $350.000
+            </h4>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCTO 3 -->
+      <div class="col-md-4">
+
+        <div class="card producto-card h-100">
+
+          <img
+            src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200&auto=format&fit=crop"
+            class="card-img-top"
+            alt="vestido"
+          >
+
+          <div class="card-body text-center">
+
+            <h5 class="card-title">
+              Vestido Elegant Red
+            </h5>
+
+            <p class="card-text">
+              Moda exclusiva de diseñador.
+            </p>
+
+            <h4 class="precio">
+              $420.000
+            </h4>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- RESERVAS -->
+  <section class="container py-5" id="reservas">
+
+    <h2 class="titulo">
+      Reservar Producto
+    </h2>
+
+    <div class="row justify-content-center">
+
+      <div class="col-md-7">
+
+        <form id="formReserva" class="formulario-reserva">
+
+          <div class="mb-3">
+            <input
+              type="text"
+              id="nombre"
+              class="form-control"
+              placeholder="Nombre"
+              required
+            >
+          </div>
+
+          <div class="mb-3">
+            <input
+              type="email"
+              id="correo"
+              class="form-control"
+              placeholder="Correo electrónico"
+              required
+            >
+          </div>
+
+          <div class="mb-3">
+            <select id="producto" class="form-select" required>
+
+              <option value="">
+                Seleccione un producto
+              </option>
+
+              <option>
+                Camiseta Luxury Black
+              </option>
+
+              <option>
+                Chaqueta Red Edition
+              </option>
+
+              <option>
+                Vestido Elegant Red
+              </option>
+
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <input
+              type="number"
+              id="cantidad"
+              class="form-control"
+              placeholder="Cantidad"
+              required
+            >
+          </div>
+
+          <button type="submit" class="btn btn-danger w-100">
+            Guardar Reserva
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    <!-- LISTA -->
+    <div class="mt-5">
+
+      <h3 class="text-center text-danger mb-4">
+        Reservas Guardadas
+      </h3>
+
+      <div id="listaReservas" class="row g-3"></div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <p>
+      © 2026 SCARFACE STORE
+    </p>
+
+  </footer>
+
+  <!-- Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.5076445699133!2d-75.56148292418419!3d6.196553126874672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e46829a7cc89143%3A0xa1407845e42e3835!2sCentro%20Comercial%20El%20Tesoro%2C%20El%20Poblado%2C%20Medell%C3%ADn%2C%20El%20Poblado%2C%20Medell%C3%ADn%2C%20Antioquia!5e0!3m2!1sen!2sco!4v1778354931092!5m2!1sen!2sco" width=1800" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</body>
+</html>

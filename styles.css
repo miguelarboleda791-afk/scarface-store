@@ -1,0 +1,149 @@
+body{
+    background-color: #000000;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background-color: #000000;
+    border-bottom: 2px solid red;
+}
+
+.navbar-brand{
+    color: red !important;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.nav-link{
+    color: white !important;
+}
+
+.nav-link:hover{
+    color: red !important;
+}
+
+/* HERO */
+
+.hero{
+    height: 100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0, 0, 0, 0.8)),
+    url("https://images.unsplash.com/photo-1445205170230-053b83016050?q=80&w=1400&auto=format&fit=crop");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero h1{
+    font-size: 4rem;
+    color: red;
+    font-weight: bold;
+}
+
+.hero p{
+    font-size: 1.3rem;
+}
+
+/* TITULOS */
+
+.titulo{
+    color: red;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+}
+
+/* TARJETAS */
+
+.producto-card{
+    background-color: #1a1a1a;
+    border: 1px solid #615353;
+
+    transition: 0.3s;
+
+    overflow: hidden;
+}
+
+.producto-card:hover{
+    transform: translateY(-10px);
+
+    border-color: red;
+
+    box-shadow: 0px 0px 20px rgba(255,0,0,0.4);
+}
+
+.producto-card img{
+    height: 350px;
+    object-fit: cover;
+}
+
+.card-title{
+    color: red;
+}
+
+.precio{
+    margin-top: 15px;
+}
+
+/* FORMULARIO */
+
+.formulario-reserva{
+    background-color: #1a1a1a;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    border: 1px solid red;
+}
+
+.form-control,
+.form-select{
+    background-color: #111;
+    border: 1px solid red;
+    color: white;
+}
+
+.form-control:focus,
+.form-select:focus{
+    background-color: #111;
+    color: white;
+    border-color: red;
+    box-shadow: none;
+}
+
+/* RESERVAS */
+
+.reserva-card{
+    background-color: #1a1a1a;
+
+    border: 1px solid red;
+
+    border-radius: 10px;
+
+    padding: 20px;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #111;
+
+    border-top: 2px solid red;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 50px;
+}
